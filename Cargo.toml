@@ -1,0 +1,26 @@
+[package]
+name = "tandemox"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+authors = ["Sunju Kim <n.e.coli.1822@gmail.com>"]
+description = "Pure-Rust tandem repeat finder: indel-tolerant detection of approximate tandem repeats in DNA, validated for concordance against Tandem Repeats Finder (TRF)."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/necoli1822/tandemox"
+documentation = "https://docs.rs/tandemox"
+keywords = ["bioinformatics", "genomics", "tandem-repeat", "dna", "microsatellite"]
+categories = ["science", "command-line-utilities"]
+
+[lib]
+name = "tandemox"
+
+[[bin]]
+name = "tandemox"
+path = "src/main.rs"
+
+[dependencies]
+needletail = "0.6"   # FASTA reading for the bin
+
+[profile.release]
+opt-level = 3
